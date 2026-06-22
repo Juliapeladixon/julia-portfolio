@@ -6,7 +6,7 @@ export const personalInfo = {
   email: "juliachafandawi@gmail.com",
   phone: "+263 788 706 504",
   whatsapp: "263788706504",
-  github: "https://github.com/juliandawi",
+  github: "https://github.com/Juliapeladixon",
   linkedin: "https://www.linkedin.com/in/juliandawi/",
   profileImage: "/images/profile.png",
   profileHeroImage: "/images/profile-hero.png",
