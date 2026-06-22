@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Julia Ndawi — Portfolio Website
+
+A modern, animated personal portfolio inspired by [this Pinterest design](https://pin.it/2tgf02ZXG) — dark theme, orange accents, sidebar navigation, and split hero with profile photo.
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 16 + React 19 |
+| Styling | Tailwind CSS 4 |
+| Animations | Framer Motion |
+| Smooth Scroll | Lenis |
+| Language | TypeScript |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Profile Photo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Save your photo as:
 
-## Learn More
+```
+public/images/profile.jpg
+```
 
-To learn more about Next.js, take a look at the following resources:
+Recommended: square crop, at least 400×400px. Until the file is added, the site shows your initials as a fallback.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit **`src/data/portfolio.ts`** for all content — bio, projects, experience, links.
 
-## Deploy on Vercel
+## Push to GitHub
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 1. Log in to GitHub CLI (one-time)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+gh auth login
+```
+
+Follow the prompts (choose GitHub.com → HTTPS → Login with browser).
+
+### 2. Create the repository and push
+
+```bash
+cd c:\Users\julia.ndawi\Documents\julia-Assignments\julia_port
+
+git add .
+git commit -m "Add portfolio website with sidebar layout and animations"
+git branch -M main
+gh repo create julia-portfolio --public --source=. --remote=origin --push --description "Personal portfolio - Julia Ndawi"
+```
+
+This creates **https://github.com/juliandawi/julia-portfolio** and pushes your code.
+
+### 3. Deploy on Vercel (optional)
+
+1. Go to [vercel.com](https://vercel.com) and import the GitHub repo
+2. Deploy — no extra config needed for Next.js
+
+## Project Structure
+
+```
+src/
+├── app/           # Layout, page, global styles
+├── components/    # Sidebar, Hero, sections
+├── data/          # Portfolio content (CV data)
+└── hooks/         # Scroll-spy for sidebar nav
+```
+
+## Links
+
+- LinkedIn: [linkedin.com/in/juliandawi](https://www.linkedin.com/in/juliandawi/)
+- GitHub: [github.com/juliandawi](https://github.com/juliandawi)
